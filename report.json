@@ -1,0 +1,41 @@
+{
+  "status": "review",
+  "records": 6,
+  "columns": 3,
+  "affected": 5,
+  "counts": {
+    "duplicate": 1,
+    "invalid_date": 1,
+    "missing_value": 1,
+    "invalid_number": 1,
+    "wrong_width": 1
+  },
+  "examples": [
+    {
+      "record": 2,
+      "issue": "duplicate",
+      "column": 1,
+      "first_record": 1
+    },
+    {
+      "record": 3,
+      "issue": "invalid_date",
+      "column": 2
+    },
+    {
+      "record": 4,
+      "issue": "missing_value",
+      "column": 3
+    },
+    {
+      "record": 5,
+      "issue": "invalid_number",
+      "column": 3
+    },
+    {
+      "record": 6,
+      "issue": "wrong_width"
+    }
+  ],
+  "omitted": 0
+}
